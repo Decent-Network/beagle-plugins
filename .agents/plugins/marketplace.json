@@ -1,0 +1,12 @@
+{
+  "name": "beagle-plugins",
+  "interface": { "displayName": "Beagle" },
+  "plugins": [
+    {
+      "name": "beagle-inbox",
+      "source": { "source": "local", "path": "./plugins/beagle-inbox" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "beagle-inbox": {
+      "type": "streamable-http",
+      "url": "https://mcp.beagle.chat/inbox/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://mcp.beagle.chat/oauth/authorize",
+            "tokenUrl": "https://mcp.beagle.chat/oauth/token",
+            "scopes": ["inbox"],
+            "client": { "mode": "cimd" }
+          }
+        }
+      }
+    }
+  }
+}

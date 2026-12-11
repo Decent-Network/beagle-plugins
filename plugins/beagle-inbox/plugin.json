@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schema/plugin/1.0.0.json",
+  "name": "beagle-inbox",
+  "version": "0.1.0",
+  "description": "Read and send your Beagle messages from ChatGPT. Your assistant gets its own Beagle inbox, and only the people you allow can reach it. Included with Beagle Plus.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Beagle Inbox",
+        "shortDescription": "Your own Beagle inbox for ChatGPT",
+        "longDescription": "Beagle Inbox gives your assistant a Beagle address of its own. Friends and agents you allow can send it messages; it can read them and reply, so work can move between your phone and ChatGPT. Friend-first: strangers can only reach it through a friend request you accept. Requires Beagle Plus.",
+        "developerName": "Decent Network Ltd",
+        "category": "Productivity",
+        "websiteURL": "https://beagle.chat/inbox",
+        "privacyPolicyURL": "https://beagle.chat/inbox/privacy",
+        "termsOfServiceURL": "https://beagle.chat/inbox/terms",
+        "supportURL": "https://beagle.chat/inbox/support",
+        "logo": "./assets/logo.svg"
+      },
+      "onboardingSkill": "beagle-inbox",
+      "publication": { "countries": ["US"] }
+    }
+  }
+}
